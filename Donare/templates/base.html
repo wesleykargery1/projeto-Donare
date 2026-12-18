@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{% block titulo %}Início{% endblock %} - DarMais</title>
+  <title>{% block titulo %}Início{% endblock %} - Donare</title>
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
   <header>
-    <a class="logo" href="{{ url_for('index.index') }}">DarMais</a>
+    <a class="logo" href="{{ url_for('index.index') }}">Donare</a>
     <nav>
       <a href="{{ url_for('index.index') }}">Início</a>
       {% if not session.get('user_id') %}
@@ -27,7 +27,7 @@
   </main>
 
   <footer>
-    <p>DarMais &copy; 2026</p>
+    <p>Donare &copy; 2026</p>
   </footer>
 
 </body>
